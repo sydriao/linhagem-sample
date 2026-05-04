@@ -1,0 +1,4 @@
+*.pyc
+__pycache__/
+_xlsx_mtime.txt
+_pending_export.txt

@@ -1,0 +1,10 @@
+[
+  {
+    "sheet": "Sales",
+    "file": "Sales.csv"
+  },
+  {
+    "sheet": "Reps",
+    "file": "Reps.csv"
+  }
+]

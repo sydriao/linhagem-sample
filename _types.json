@@ -1,0 +1,14 @@
+{
+  "Sales": {
+    "ID": "str",
+    "Region": "str",
+    "Product": "str",
+    "Units": "str",
+    "Revenue": "str"
+  },
+  "Reps": {
+    "Name": "str",
+    "Region": "str",
+    "Quota": "str"
+  }
+}
